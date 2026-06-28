@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <!-- 顶部栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#1E88E5"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:contentDescription="返回" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="汇率计算器"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <View
+            android:layout_width="32dp"
+            android:layout_height="32dp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 货币选择区域 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="货币换算"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="16dp" />
+
+            <!-- 来源货币 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="金额"
+                    android:textSize="14sp"
+                    android:textColor="#6C757D" />
+
+                <EditText
+                    android:id="@+id/et_amount"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="1000"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:inputType="numberDecimal"
+                    android:background="@null"
+                    android:gravity="end"
+                    android:layout_marginStart="16dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_from"
+                    android:layout_width="100dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="12dp" />
+
+            </LinearLayout>
+
+            <!-- 交换按钮 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:id="@+id/tv_swap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="⇅ 交换货币"
+                    android:textSize="14sp"
+                    android:textColor="#1E88E5"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:paddingHorizontal="20dp" />
+
+            </LinearLayout>
+
+            <!-- 目标货币 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="换算结果"
+                    android:textSize="14sp"
+                    android:textColor="#6C757D" />
+
+                <TextView
+                    android:id="@+id/tv_result"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="0.00"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#1E88E5"
+                    android:gravity="end"
+                    android:layout_marginStart="16dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_to"
+                    android:layout_width="100dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="12dp" />
+
+            </LinearLayout>
+
+            <!-- 当前汇率显示 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:layout_marginTop="16dp"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="当前汇率"
+                    android:textSize="14sp"
+                    android:textColor="#6C757D" />
+
+                <TextView
+                    android:id="@+id/tv_rate_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1 USD = 7.2200 CNY"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+            <!-- 常用货币快捷选择 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="常用货币"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/quick_usd"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="USD"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_eur"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="EUR"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_gbp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="GBP"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_jpy"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="JPY"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:id="@+id/quick_hkd"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="HKD"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_cad"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="CAD"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_aud"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="AUD"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_cny"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:text="CNY"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

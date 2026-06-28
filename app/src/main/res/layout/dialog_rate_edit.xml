@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tv_dialog_title"
+        android:text="添加汇率"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 来源货币 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="来源货币"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_from_currency"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="例如: USD"
+        android:background="@drawable/bg_edit_text"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 目标货币 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="目标货币"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_to_currency"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="例如: CNY"
+        android:background="@drawable/bg_edit_text"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 汇率 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="汇率 (中间价)"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_rate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="例如: 7.2200"
+        android:inputType="numberDecimal"
+        android:background="@drawable/bg_edit_text"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 买入价 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="买入价"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_buy_rate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="例如: 7.2100"
+        android:inputType="numberDecimal"
+        android:background="@drawable/bg_edit_text"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 卖出价 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="卖出价"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_sell_rate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="例如: 7.2300"
+        android:inputType="numberDecimal"
+        android:background="@drawable/bg_edit_text"
+        android:paddingHorizontal="12dp"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_confirm"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="确认"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:background="#1E88E5" />
+
+</LinearLayout>

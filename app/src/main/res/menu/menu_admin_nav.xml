@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_admin_home"
+        android:title="首页"
+        android:icon="@android:drawable/ic_dialog_map" />
+
+    <item
+        android:id="@+id/nav_admin_users"
+        android:title="用户"
+        android:icon="@android:drawable/ic_dialog_info" />
+
+    <item
+        android:id="@+id/nav_admin_rates"
+        android:title="汇率"
+        android:icon="@android:drawable/ic_dialog_email" />
+
+    <item
+        android:id="@+id/nav_admin_transactions"
+        android:title="交易"
+        android:icon="@android:drawable/ic_dialog_alert" />
+
+    <item
+        android:id="@+id/nav_admin_notifications"
+        android:title="通知"
+        android:icon="@android:drawable/ic_dialog_dialer" />
+
+</menu>

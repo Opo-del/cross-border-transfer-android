@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@drawable/bg_login_gradient">
+
+  <!-- Logo区域 -->
+  <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:gravity="center"
+      android:layout_marginBottom="40dp">
+
+    <TextView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="💱"
+        android:textSize="36sp"
+        android:gravity="center"
+        android:background="@drawable/bg_logo_rounded"
+        android:textColor="#1E88E5"
+        android:elevation="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RemitRate"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="跨境汇款 · 极速到账"
+        android:textSize="12sp"
+        android:textColor="#FFFFFF"
+        android:alpha="0.7"
+        android:layout_marginTop="4dp" />
+
+  </LinearLayout>
+
+  <!-- 登录卡片 -->
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:background="@drawable/bg_login_card"
+      android:padding="24dp"
+      android:elevation="8dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="欢迎登录"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 账号输入框 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="账号"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_account"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="请输入用户名"
+        android:textColor="#333333"
+        android:textColorHint="#999999"
+        android:background="@drawable/bg_login_input"
+        android:paddingHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 密码输入框 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="密码"
+        android:textSize="12sp"
+        android:textColor="#6C757D" />
+
+    <EditText
+        android:id="@+id/et_pwd"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="请输入密码"
+        android:textColor="#333333"
+        android:textColorHint="#999999"
+        android:inputType="textPassword"
+        android:background="@drawable/bg_login_input"
+        android:paddingHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 身份选择 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="登录身份"
+        android:textSize="12sp"
+        android:textColor="#6C757D"
+        android:layout_marginBottom="8dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_role"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+      <RadioButton
+          android:id="@+id/rb_user"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="普通用户"
+          android:textColor="#333333"
+          android:buttonTint="#1E88E5"
+          android:checked="true" />
+
+      <RadioButton
+          android:id="@+id/rb_admin"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="管理员"
+          android:textColor="#333333"
+          android:buttonTint="#1E88E5"
+          android:layout_marginStart="40dp" />
+
+    </RadioGroup>
+
+    <!-- 登录按钮 -->
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="登 录"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_login_btn"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 注册按钮 -->
+    <TextView
+        android:id="@+id/btn_register"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:text="还没有账号？立即注册 →"
+        android:textSize="13sp"
+        android:textColor="#1E88E5"
+        android:gravity="center"
+        android:background="@android:color/transparent" />
+
+  </LinearLayout>
+
+  <!-- 底部版本信息 -->
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="v1.0.0"
+      android:textSize="11sp"
+      android:textColor="#FFFFFF"
+      android:alpha="0.5"
+      android:layout_marginTop="20dp" />
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Remitrate</string>
+    <string name="hint_account">请输入账号：</string>
+    <string name="hint_pwd">请输入密码：</string>
+    <string name="btn_login_text">登录</string>
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

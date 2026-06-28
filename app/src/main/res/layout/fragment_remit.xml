@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 汇款金额卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="汇款金额"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 快捷金额按钮 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/quick_amount_500"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="32dp"
+                    android:text="¥500"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_amount_1000"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="32dp"
+                    android:text="¥1,000"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_amount_5000"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="32dp"
+                    android:text="¥5,000"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/quick_amount_10000"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="32dp"
+                    android:text="¥10,000"
+                    android:gravity="center"
+                    android:background="#E3F2FD"
+                    android:textColor="#1E88E5" />
+
+            </LinearLayout>
+
+            <!-- 金额输入 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="#F8F9FA"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="¥"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#1E88E5"
+                    android:layout_marginEnd="8dp" />
+
+                <EditText
+                    android:id="@+id/et_amount"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:hint="输入汇款金额"
+                    android:inputType="numberDecimal"
+                    android:textSize="20sp"
+                    android:background="@null"
+                    android:padding="8dp" />
+
+            </LinearLayout>
+
+            <!-- 汇率信息 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="实时汇率"
+                    android:textSize="13sp"
+                    android:textColor="#6C757D" />
+
+                <TextView
+                    android:id="@+id/tv_rate"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="加载中..."
+                    android:textSize="13sp"
+                    android:textColor="#333333"
+                    android:gravity="end" />
+
+            </LinearLayout>
+
+            <!-- 手续费 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="手续费"
+                    android:textSize="13sp"
+                    android:textColor="#6C757D" />
+
+                <TextView
+                    android:id="@+id/tv_fee"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="¥0.00"
+                    android:textSize="13sp"
+                    android:textColor="#333333"
+                    android:gravity="end" />
+
+            </LinearLayout>
+
+            <!-- 预计到账 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="预计到账"
+                    android:textSize="13sp"
+                    android:textColor="#6C757D" />
+
+                <TextView
+                    android:id="@+id/tv_final_amount"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="¥0.00"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#1E88E5"
+                    android:gravity="end" />
+
+            </LinearLayout>
+
+            <!-- 汇款限额提示 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp"
+                android:background="#FFF3E0"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠️"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="单笔限额 ¥50,000，每日限额 ¥200,000"
+                    android:textSize="11sp"
+                    android:textColor="#E65100"
+                    android:layout_marginStart="8dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- 到账时间预估卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⏱️ 预计到账时间"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tv_delivery_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1-3个工作日"
+                android:textSize="13sp"
+                android:textColor="#4CAF50" />
+
+        </LinearLayout>
+
+        <!-- 收款信息卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:padding="20dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="收款信息"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 常用收款人下拉 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="常用收款人"
+                android:textSize="12sp"
+                android:textColor="#6C757D" />
+
+            <Spinner
+                android:id="@+id/spinner_saved_recipient"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EEEEEE"
+                android:layout_marginVertical="8dp" />
+
+            <!-- 收款人姓名 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="收款人姓名 *"
+                android:textSize="12sp"
+                android:textColor="#6C757D" />
+
+            <EditText
+                android:id="@+id/et_recipient_name"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="输入收款人姓名"
+                android:background="@android:drawable/edit_text"
+                android:padding="8dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 收款银行 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="收款银行 *"
+                android:textSize="12sp"
+                android:textColor="#6C757D" />
+
+            <EditText
+                android:id="@+id/et_bank_name"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="输入收款银行名称"
+                android:background="@android:drawable/edit_text"
+                android:padding="8dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 银行账号 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="银行账号 *"
+                android:textSize="12sp"
+                android:textColor="#6C757D" />
+
+            <EditText
+                android:id="@+id/et_account_number"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="输入银行账号"
+                android:inputType="number"
+                android:background="@android:drawable/edit_text"
+                android:padding="8dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- SWIFT/BIC代码 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SWIFT/BIC代码 *"
+                android:textSize="12sp"
+                android:textColor="#6C757D" />
+
+            <EditText
+                android:id="@+id/et_swift_code"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="输入SWIFT/BIC代码"
+                android:background="@android:drawable/edit_text"
+                android:padding="8dp"
+                android:layout_marginTop="4dp" />
+
+            <!-- 选择收款国家 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="收款国家/地区 *"
+                android:textSize="12sp"
+                android:textColor="#6C757D"
+                android:layout_marginTop="12dp" />
+
+            <Spinner
+                android:id="@+id/spinner_country"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp" />
+
+            <!-- 保存收款人按钮 -->
+            <Button
+                android:id="@+id/btn_save_recipient"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="保存为常用收款人"
+                android:textSize="11sp"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#1E88E5"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <!-- 汇款用途卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:padding="20dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="汇款用途"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <Spinner
+                android:id="@+id/spinner_purpose"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+        </LinearLayout>
+
+        <!-- 汇款附言卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:padding="20dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="汇款附言（选填）"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/et_notes"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:hint="输入汇款附言"
+                android:gravity="top"
+                android:background="@android:drawable/edit_text"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <!-- 费率说明卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="12dp"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 费率说明"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• 手续费：0.1%（最低¥10）\n• 汇率：以交易时实时汇率为准\n• 到账时间：1-3个工作日\n• 支持国家：美国、英国、欧洲、日本等50+国家"
+                android:textSize="11sp"
+                android:textColor="#6C757D"
+                android:lineSpacingExtra="4dp" />
+
+        </LinearLayout>
+
+        <!-- 确认汇款按钮 -->
+        <Button
+            android:id="@+id/btn_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="确认汇款"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#1E88E5"
+            android:layout_marginTop="8dp" />
+
+        <!-- 提示信息 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="汇款通常1-3个工作日到账，具体以银行处理时间为准"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
